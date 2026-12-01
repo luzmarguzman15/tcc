@@ -53,12 +53,3 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // 3. BOTÃO OTTO ACESSÓRIOS (Sem duplicação e protegido contra null)
-  const botaoOtto = document.getElementById('btn-otto');
-  if (botaoOtto) {
-    botaoOtto.addEventListener('click', () => {
-      console.log('Botão personalizado clicado com sucesso!');
-      alert('Você clicou no botão da Otto Acessórios!');
-    });
-  }
-});

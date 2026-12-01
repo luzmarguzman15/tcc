@@ -260,4 +260,19 @@ body {
     transform: translateY(0);
     box-shadow: 0 2px 4px rgba(0, 118, 255, 0.1);
   }
+.btn-jogo-borabill{
+    background-color: red;
+    color: white;
+    text-decoration: none;
+    padding: 12px 25px;
+    border-radius: 15px;
+    display: inline-block;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
 
+.btn-jogo-borabill:hover{
+    background-color: darkred;
+    transform: scale(1.05);
+}

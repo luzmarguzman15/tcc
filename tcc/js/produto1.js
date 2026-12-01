@@ -20,7 +20,7 @@ document.getElementById('mais').onclick = () => { qtd++; atualizar(); }
 document.getElementById('menos').onclick = () => { if(qtd>0){ qtd--; atualizar(); } }
 
 btn.onclick = () => {
-  window.location.href = `https://wa.me/5542999999999?text=Quero COMPRAR ${qtd}x ENGATE CRUZE HATCH 2017`;
+  window.location.href = `https://wa.me/5545988131418?text=Quero COMPRAR ${qtd}x ENGATE CRUZE HATCH 2017`;
 }
 
 atualizar();

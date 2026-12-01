@@ -13,7 +13,7 @@ busca.addEventListener('input', () => {
     }
   });
 });
-
+ 
 cards.forEach(card => {
   card.querySelector('.btn-card').addEventListener('click', () => {
     const nome = card.querySelector('h3').innerText;
